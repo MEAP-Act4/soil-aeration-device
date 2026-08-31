@@ -1,0 +1,23 @@
+name: soil_aeration
+description: "Soil Aeration Device — companion app for a timer-controlled Arduino Uno vibrating-rod aerator."
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.1.2
+  cupertino_icons: ^1.0.6
+
+  # Real hardware (HC-05 Bluetooth SPP): uncomment, run `flutter pub get`,
+  # then set kUseRealBluetooth = true in lib/services/device_connection.dart.
+  # flutter_bluetooth_serial: ^0.4.0
+
+dev_dependencies:
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
